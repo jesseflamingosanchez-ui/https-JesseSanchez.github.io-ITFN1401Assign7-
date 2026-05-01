@@ -1,0 +1,11 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.animate {
+    transition: transform 0.5s;
+}
+
+.animate:hover {
+    transform: scale(1.2) rotate(10deg);
+}

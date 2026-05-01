@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- SEO Meta Tags -->
+    <meta name="author" content="Jesse Sanchez">
+    <meta name="description" content="Jesse Sanchez portfolio website, web development student, HTML CSS JavaScript projects, contact information and personal profile.">
+
+    <title>Jesse Sanchez | Home</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .animate {
+            transition: transform 0.5s;
+        }
+
+        .animate:hover {
+            transform: scale(1.2) rotate(10deg);
+        }
+    </style>
+
+    <script src="script.js"></script>
+</head>
+
+<body onload="showLastModified()">
+
+<header>
+    <!-- Created by Batavia Sumlin -->
+    <h1>Jesse Sanchez</h1>
+    <p>Welcome to My Portfolio</p>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="extra.html">Projects</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Welcome</h2>
+        <p>This is my homepage where I share my journey learning web development.</p>
+    </section>
+
+    <section>
+        <h2>Featured</h2>
+        <img 
+            src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg"
+            alt="HTML Logo"
+            height="300"
+            width="200"
+            class="animate">
+    </section>
+</main>
+
+<footer>
+    <p>Contact: Jessesanchez.c@gmail.com</p>
+    <p>Assignment Due Date: April 15</p>
+    <div id="lastModified"></div>
+</footer>
+
+</body>
+</html>
